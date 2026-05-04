@@ -1,0 +1,178 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [1.853, 61.255] },
+      "properties": {
+        "id": "no-statfjord-a",
+        "name": "Statfjord A",
+        "category": "oil-platforms",
+        "country": "NO",
+        "operator": "Equinor",
+        "tags": ["north-sea", "concrete-gravity-base"],
+        "verified": true,
+        "source": "discovered",
+        "category_display": "Oil Platforms",
+        "category_icon": "platform",
+        "category_osm_query": "node[man_made=oil_platform][name~\"^{name}$\",i];"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [1.825, 61.205] },
+      "properties": {
+        "id": "no-statfjord-b",
+        "name": "Statfjord B",
+        "category": "oil-platforms",
+        "country": "NO",
+        "operator": "Equinor",
+        "tags": ["north-sea", "concrete-gravity-base"],
+        "verified": true,
+        "source": "discovered"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [2.158, 61.453] },
+      "properties": {
+        "id": "no-snorre-a",
+        "name": "Snorre A",
+        "category": "oil-platforms",
+        "country": "NO",
+        "operator": "Equinor",
+        "tags": ["north-sea", "tension-leg"],
+        "verified": true,
+        "source": "discovered"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [3.717, 60.643] },
+      "properties": {
+        "id": "no-troll-a",
+        "name": "Troll A",
+        "category": "oil-platforms",
+        "aliases": ["Troll Gas"],
+        "country": "NO",
+        "operator": "Equinor",
+        "tags": ["north-sea", "concrete-gravity-base", "gas"],
+        "verified": true,
+        "source": "discovered"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [2.820, 60.486] },
+      "properties": {
+        "id": "no-oseberg-a",
+        "name": "Oseberg A",
+        "category": "oil-platforms",
+        "country": "NO",
+        "operator": "Equinor",
+        "tags": ["north-sea", "fixed-steel-jacket"],
+        "verified": true,
+        "source": "discovered"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [2.272, 61.187] },
+      "properties": {
+        "id": "no-gullfaks-a",
+        "name": "Gullfaks A",
+        "category": "oil-platforms",
+        "country": "NO",
+        "operator": "Equinor",
+        "tags": ["north-sea", "concrete-gravity-base"],
+        "verified": true,
+        "source": "discovered"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [3.213, 56.547] },
+      "properties": {
+        "id": "no-ekofisk-center",
+        "name": "Ekofisk Center",
+        "category": "oil-platforms",
+        "aliases": ["Ekofisk Complex", "Ekofisk 2/4"],
+        "country": "NO",
+        "operator": "ConocoPhillips",
+        "tags": ["north-sea", "complex"],
+        "verified": true,
+        "source": "discovered"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [1.911, 58.365] },
+      "properties": {
+        "id": "no-sleipner-a",
+        "name": "Sleipner A",
+        "category": "oil-platforms",
+        "country": "NO",
+        "operator": "Equinor",
+        "tags": ["north-sea", "concrete-gravity-base", "gas", "co2-capture"],
+        "verified": true,
+        "source": "discovered"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [7.317, 65.319] },
+      "properties": {
+        "id": "no-heidrun",
+        "name": "Heidrun",
+        "category": "oil-platforms",
+        "country": "NO",
+        "operator": "Equinor",
+        "tags": ["norwegian-sea", "tension-leg"],
+        "verified": true,
+        "source": "discovered"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [22.250, 71.300] },
+      "properties": {
+        "id": "no-goliat",
+        "name": "Goliat",
+        "category": "oil-platforms",
+        "country": "NO",
+        "operator": "Vår Energi",
+        "tags": ["barents-sea", "fpso"],
+        "verified": true,
+        "source": "discovered"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [2.231, 58.853] },
+      "properties": {
+        "id": "no-johan-sverdrup",
+        "name": "Johan Sverdrup",
+        "category": "oil-platforms",
+        "country": "NO",
+        "operator": "Equinor",
+        "tags": ["north-sea", "complex", "modern"],
+        "verified": true,
+        "source": "discovered"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": { "type": "Point", "coordinates": [3.392, 56.281] },
+      "properties": {
+        "id": "no-valhall",
+        "name": "Valhall",
+        "category": "oil-platforms",
+        "country": "NO",
+        "operator": "Aker BP",
+        "tags": ["north-sea", "complex"],
+        "verified": true,
+        "source": "discovered"
+      }
+    }
+  ]
+}
